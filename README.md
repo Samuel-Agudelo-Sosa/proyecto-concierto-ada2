@@ -115,7 +115,7 @@ python3 test_generador.py
    $$0 \le cx \le N, \quad 0 \le cy \le N, \quad 0 \le d_i \le 2N$$
 
 ### 5.3. Función Objetivo: ¿Cómo evitar "favorecer" a una ciudad sobre otra?
-Uno de los puntos clave a defender en la sustentación oral es el diseño de la función objetivo:
+Uno de los puntos clave es el diseño de la función objetivo:
 
 $$\text{Minimizar } \quad Z = d_{\text{max}} + \Delta = d_{\text{max}} + (d_{\text{max}} - d_{\text{min}})$$
 
