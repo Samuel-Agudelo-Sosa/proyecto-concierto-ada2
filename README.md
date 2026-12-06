@@ -129,7 +129,7 @@ $$\text{Minimizar } \quad Z = d_{\text{max}} + \Delta = d_{\text{max}} + (d_{\te
 
 ---
 
-## 6. Análisis de Casos Especiales (Recomendados por el Profesor)
+## 6. Análisis de Casos Especiales
 
 Durante la sustentación se pueden evaluar casos límite:
 
