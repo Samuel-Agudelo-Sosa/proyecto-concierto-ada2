@@ -1,7 +1,7 @@
 # Proyecto 2 - Optimización: "¿Dónde pongo mi concierto?"
 **Curso:** Análisis y Diseño de Algoritmos II (ADA II)  
 **Profesor:** Miguel Ángel Askar Rodríguez, Mg.  
-**Universidad del Valle - Cali, Colombia**
+**Universidad del Valle**
 
 ---
 
